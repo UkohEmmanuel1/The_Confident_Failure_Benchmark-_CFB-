@@ -1,1 +1,11 @@
 .env
+/venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore database files
+*.db
+# Ignore log files
+*.log
