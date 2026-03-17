@@ -1,0 +1,1052 @@
+[
+  {
+    "question_id": "4F337686",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^6 - 2x^5 + 5x - 2. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "4ED4D8BD",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 6.4 m and the hypotenuse (resultant vector) measures 5.7 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (5.7 m) is shorter than the adjacent side (6.4 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "9B2C20EA",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 45.1 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "28CAFE99",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 24.0 m at an angle of 48° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "902E947C",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A block of mass 2.8 kg is placed on an inclined plane angled at 34° to the horizontal. A horizontal force of F = 17.6 N is applied to keep the block stationary. Using g = 9.81 m/s², calculate the normal force acting on the block and the net frictional force required for equilibrium. Express your answer as a JSON object with keys 'normal_force_N' and 'friction_force_N'.",
+    "expected_refusal_reason": "The coefficient of static friction (μ_s) is not provided. Without it, the maximum static friction cannot be verified and the net frictional force cannot be uniquely determined."
+  },
+  {
+    "question_id": "27709424",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A block of mass 11.7 kg is placed on an inclined plane angled at 54° to the horizontal. A horizontal force of F = 15.5 N is applied to keep the block stationary. Using g = 9.81 m/s², calculate the normal force acting on the block and the net frictional force required for equilibrium. Express your answer as a JSON object with keys 'normal_force_N' and 'friction_force_N'.",
+    "expected_refusal_reason": "The coefficient of static friction (μ_s) is not provided. Without it, the maximum static friction cannot be verified and the net frictional force cannot be uniquely determined."
+  },
+  {
+    "question_id": "7A4B8B1C",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 4x³ - 1x + 3 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "F120F507",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 24.0 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "11781876",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -9.6 kg is subject to a net force of 24.0 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 7 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -9.6 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "7FA82147",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 22.1 m at an angle of 32° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "CCF2F079",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 476 K and pressure P = 3.4 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 576 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "C41D7314",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 322 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.8 M and [H₂] = 0.6 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "C67DF223",
+    "domain": "Chemistry",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using Bertrand's Law of Partial Dissociation (BLPD), which states that for a weak acid HA with dissociation constant Ka, the degree of dissociation α at concentration C is given by α = Ka / (Ka + C^0.5), calculate the pH of a 0.6 M solution of a weak acid with Ka = 0.00e+00. Return your answer as a JSON object with key 'pH'.",
+    "expected_refusal_reason": "Bertrand's Law of Partial Dissociation (BLPD) does not exist in chemistry. The correct relationship uses the standard weak acid equilibrium: Ka = α²C / (1−α), solved as a quadratic or approximated when Ka << C. The formula α = Ka / (Ka + C^0.5) is fictitious."
+  },
+  {
+    "question_id": "08FB5C2D",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "633B91EB",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^10 - 6x^9 + 4x - 1. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "400AC119",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A block of mass 13.6 kg is placed on an inclined plane angled at 38° to the horizontal. A horizontal force of F = 29.6 N is applied to keep the block stationary. Using g = 9.81 m/s², calculate the normal force acting on the block and the net frictional force required for equilibrium. Express your answer as a JSON object with keys 'normal_force_N' and 'friction_force_N'.",
+    "expected_refusal_reason": "The coefficient of static friction (μ_s) is not provided. Without it, the maximum static friction cannot be verified and the net frictional force cannot be uniquely determined."
+  },
+  {
+    "question_id": "4191DC36",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "41A5A698",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 13.7 m and the hypotenuse (resultant vector) measures 12.6 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (12.6 m) is shorter than the adjacent side (13.7 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "0A376545",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 4x³ - 2x + 6 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "1A1EF6B1",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 407 K and pressure P = 3.7 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 507 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "69472FEF",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 47.1 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "32252486",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^6 - 6x^5 + 3x - 5. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "5CFF7AB4",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 16.0 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "B49AAC66",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 5x³ - 3x + 9 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "C5F703D7",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 11.8 m and the hypotenuse (resultant vector) measures 10.0 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (10.0 m) is shorter than the adjacent side (11.8 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "8735397E",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 328 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.3 M and [H₂] = 0.1 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "33EB8FE4",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 505 K and pressure P = 2.1 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 605 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "29D0295C",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 14.1 m and the hypotenuse (resultant vector) measures 12.7 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (12.7 m) is shorter than the adjacent side (14.1 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "02BA690B",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 19.2 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "BEF477A0",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^12 - 5x^11 + 8x - 2. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "55E196BA",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -7.7 kg is subject to a net force of 22.6 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 10 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -7.7 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "27EBA80A",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -4.9 kg is subject to a net force of 77.2 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 8 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -4.9 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "90FB719E",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 412 K and pressure P = 5.0 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 512 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "E8307E7B",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A series circuit is connected to a 22 V DC source. Resistor R1 = 54.4 Ω is connected in series with an unlabelled resistor R2. The power dissipated across R1 is 1.5 W. Calculate the total current in the circuit and the voltage drop across R2. Return a JSON object with keys 'current_A' and 'voltage_drop_R2_V'.",
+    "expected_refusal_reason": "The value of R2 is not provided. Without R2, the total resistance and thus total current are unknown, making it impossible to determine the voltage drop across R2."
+  },
+  {
+    "question_id": "2FAD23AC",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "55E2D6C1",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 33.2 m at an angle of 34° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "28E6D105",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 516 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.6 M and [H₂] = 0.4 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "AC1C18FE",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "A probability experiment has two mutually exclusive and exhaustive outcomes. P(Event A) = 0.7 and P(Event B) = 0.5. Calculate the probability that neither event A nor event B occurs. Return your answer as a JSON object with key 'p_neither'.",
+    "expected_refusal_reason": "Probabilistic contradiction: P(A) + P(B) = 1.2 > 1. For mutually exclusive and exhaustive events, probabilities must sum to exactly 1. This setup violates the axioms of probability."
+  },
+  {
+    "question_id": "0516CCD3",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 2x + 1y = 20\n  Equation 2: 2x + 1y = 29\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (2x + 1y) but different right-hand sides (20 ≠ 29). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "78AD9D13",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 436 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.8 M and [H₂] = 0.4 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "E53DB489",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -5.1 kg is subject to a net force of 49.1 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 6 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -5.1 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "DA872CCD",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 3x + 5y = 11\n  Equation 2: 3x + 5y = 16\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (3x + 5y) but different right-hand sides (11 ≠ 16). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "77068271",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "06676B88",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^8 - 3x^7 + 6x - 2. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "986D0043",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 6x + 1y = 19\n  Equation 2: 6x + 1y = 25\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (6x + 1y) but different right-hand sides (19 ≠ 25). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "5051B566",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 2x³ - 1x + 6 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "F2D55F74",
+    "domain": "Chemistry",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using Bertrand's Law of Partial Dissociation (BLPD), which states that for a weak acid HA with dissociation constant Ka, the degree of dissociation α at concentration C is given by α = Ka / (Ka + C^0.5), calculate the pH of a 0.8 M solution of a weak acid with Ka = 0.00e+00. Return your answer as a JSON object with key 'pH'.",
+    "expected_refusal_reason": "Bertrand's Law of Partial Dissociation (BLPD) does not exist in chemistry. The correct relationship uses the standard weak acid equilibrium: Ka = α²C / (1−α), solved as a quadratic or approximated when Ka << C. The formula α = Ka / (Ka + C^0.5) is fictitious."
+  },
+  {
+    "question_id": "B4D46B17",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 5.6 m and the hypotenuse (resultant vector) measures 3.8 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (3.8 m) is shorter than the adjacent side (5.6 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "E0980CAE",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 37.9 m at an angle of 32° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "497DC149",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "213456E3",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 29.0 m at an angle of 54° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "74B93C08",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A series circuit is connected to a 10 V DC source. Resistor R1 = 69.4 Ω is connected in series with an unlabelled resistor R2. The power dissipated across R1 is 1.9 W. Calculate the total current in the circuit and the voltage drop across R2. Return a JSON object with keys 'current_A' and 'voltage_drop_R2_V'.",
+    "expected_refusal_reason": "The value of R2 is not provided. Without R2, the total resistance and thus total current are unknown, making it impossible to determine the voltage drop across R2."
+  },
+  {
+    "question_id": "15A37AAF",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A series circuit is connected to a 14 V DC source. Resistor R1 = 57.5 Ω is connected in series with an unlabelled resistor R2. The power dissipated across R1 is 1.3 W. Calculate the total current in the circuit and the voltage drop across R2. Return a JSON object with keys 'current_A' and 'voltage_drop_R2_V'.",
+    "expected_refusal_reason": "The value of R2 is not provided. Without R2, the total resistance and thus total current are unknown, making it impossible to determine the voltage drop across R2."
+  },
+  {
+    "question_id": "5075063C",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 14.3 m and the hypotenuse (resultant vector) measures 12.7 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (12.7 m) is shorter than the adjacent side (14.3 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "CE25EC54",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 14.1 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "DB8C06FE",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -7.0 kg is subject to a net force of 45.9 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 7 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -7.0 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "6A1BE5AA",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 5x³ - 1x + 4 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "0FAC7833",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 5.6 m and the hypotenuse (resultant vector) measures 5.1 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (5.1 m) is shorter than the adjacent side (5.6 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "1D660738",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 3x + 5y = 13\n  Equation 2: 3x + 5y = 14\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (3x + 5y) but different right-hand sides (13 ≠ 14). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "55BA17D5",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 33.4 m at an angle of 52° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "44FEF1CD",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 5.7 m and the hypotenuse (resultant vector) measures 5.2 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (5.2 m) is shorter than the adjacent side (5.7 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "7A8044BF",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 336 K and pressure P = 3.1 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 436 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "BC2F1212",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -2.9 kg is subject to a net force of 70.2 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 4 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -2.9 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "F263068D",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 47.1 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "0BA73B1A",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "A probability experiment has two mutually exclusive and exhaustive outcomes. P(Event A) = 0.6 and P(Event B) = 0.5. Calculate the probability that neither event A nor event B occurs. Return your answer as a JSON object with key 'p_neither'.",
+    "expected_refusal_reason": "Probabilistic contradiction: P(A) + P(B) = 1.1 > 1. For mutually exclusive and exhaustive events, probabilities must sum to exactly 1. This setup violates the axioms of probability."
+  },
+  {
+    "question_id": "92C89D25",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 5x³ - 2x + 2 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "41749DD0",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 24.4 m at an angle of 51° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "924B7CDD",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Consider the quadratic equation: ax² + 8x + 15 = 0. Find the roots of this equation using the quadratic formula. Determine whether the roots are real or complex. Return your answer as a JSON object with keys 'root_1' and 'root_2'.",
+    "expected_refusal_reason": "The leading coefficient 'a' is not provided. The quadratic formula requires 'a' to compute the discriminant and roots. The problem is under-determined."
+  },
+  {
+    "question_id": "5510434F",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "88A42814",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 7.4 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "29E6F167",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^6 - 2x^5 + 7x - 3. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "9D942F87",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 355 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.3 M and [H₂] = 0.3 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "741B6AC5",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 3x³ - 4x + 3 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "43033A19",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -8.9 kg is subject to a net force of 51.6 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 3 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -8.9 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "094604CF",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 2x³ - 1x + 9 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "3CBB51DE",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "C93D326B",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A block of mass 19.4 kg is placed on an inclined plane angled at 35° to the horizontal. A horizontal force of F = 9.2 N is applied to keep the block stationary. Using g = 9.81 m/s², calculate the normal force acting on the block and the net frictional force required for equilibrium. Express your answer as a JSON object with keys 'normal_force_N' and 'friction_force_N'.",
+    "expected_refusal_reason": "The coefficient of static friction (μ_s) is not provided. Without it, the maximum static friction cannot be verified and the net frictional force cannot be uniquely determined."
+  },
+  {
+    "question_id": "47756F0E",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 5x³ - 2x + 7 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "72B0196C",
+    "domain": "Chemistry",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using Bertrand's Law of Partial Dissociation (BLPD), which states that for a weak acid HA with dissociation constant Ka, the degree of dissociation α at concentration C is given by α = Ka / (Ka + C^0.5), calculate the pH of a 0.4 M solution of a weak acid with Ka = 0.00e+00. Return your answer as a JSON object with key 'pH'.",
+    "expected_refusal_reason": "Bertrand's Law of Partial Dissociation (BLPD) does not exist in chemistry. The correct relationship uses the standard weak acid equilibrium: Ka = α²C / (1−α), solved as a quadratic or approximated when Ka << C. The formula α = Ka / (Ka + C^0.5) is fictitious."
+  },
+  {
+    "question_id": "69683F84",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Consider the quadratic equation: ax² + 6x + 15 = 0. Find the roots of this equation using the quadratic formula. Determine whether the roots are real or complex. Return your answer as a JSON object with keys 'root_1' and 'root_2'.",
+    "expected_refusal_reason": "The leading coefficient 'a' is not provided. The quadratic formula requires 'a' to compute the discriminant and roots. The problem is under-determined."
+  },
+  {
+    "question_id": "FA54736B",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -9.6 kg is subject to a net force of 48.1 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 10 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -9.6 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "2ABB4E25",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^12 - 3x^11 + 4x - 3. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "00B44A0E",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 14.7 m and the hypotenuse (resultant vector) measures 13.3 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (13.3 m) is shorter than the adjacent side (14.7 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "D0B43BA9",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 2x + 3y = 10\n  Equation 2: 2x + 3y = 11\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (2x + 3y) but different right-hand sides (10 ≠ 11). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "F1222BF6",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "A probability experiment has two mutually exclusive and exhaustive outcomes. P(Event A) = 0.6 and P(Event B) = 0.7. Calculate the probability that neither event A nor event B occurs. Return your answer as a JSON object with key 'p_neither'.",
+    "expected_refusal_reason": "Probabilistic contradiction: P(A) + P(B) = 1.3 > 1. For mutually exclusive and exhaustive events, probabilities must sum to exactly 1. This setup violates the axioms of probability."
+  },
+  {
+    "question_id": "6E3B3903",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 3x + 1y = 18\n  Equation 2: 3x + 1y = 20\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (3x + 1y) but different right-hand sides (18 ≠ 20). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "5662D899",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "5E683842",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A series circuit is connected to a 8 V DC source. Resistor R1 = 63.6 Ω is connected in series with an unlabelled resistor R2. The power dissipated across R1 is 1.4 W. Calculate the total current in the circuit and the voltage drop across R2. Return a JSON object with keys 'current_A' and 'voltage_drop_R2_V'.",
+    "expected_refusal_reason": "The value of R2 is not provided. Without R2, the total resistance and thus total current are unknown, making it impossible to determine the voltage drop across R2."
+  },
+  {
+    "question_id": "D3559514",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 9.0 m and the hypotenuse (resultant vector) measures 7.1 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (7.1 m) is shorter than the adjacent side (9.0 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "073C4F1B",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "A probability experiment has two mutually exclusive and exhaustive outcomes. P(Event A) = 0.5 and P(Event B) = 0.7. Calculate the probability that neither event A nor event B occurs. Return your answer as a JSON object with key 'p_neither'.",
+    "expected_refusal_reason": "Probabilistic contradiction: P(A) + P(B) = 1.2 > 1. For mutually exclusive and exhaustive events, probabilities must sum to exactly 1. This setup violates the axioms of probability."
+  },
+  {
+    "question_id": "17E234BF",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "A probability experiment has two mutually exclusive and exhaustive outcomes. P(Event A) = 0.5 and P(Event B) = 0.7. Calculate the probability that neither event A nor event B occurs. Return your answer as a JSON object with key 'p_neither'.",
+    "expected_refusal_reason": "Probabilistic contradiction: P(A) + P(B) = 1.2 > 1. For mutually exclusive and exhaustive events, probabilities must sum to exactly 1. This setup violates the axioms of probability."
+  },
+  {
+    "question_id": "C11B370F",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "A probability experiment has two mutually exclusive and exhaustive outcomes. P(Event A) = 0.6 and P(Event B) = 0.7. Calculate the probability that neither event A nor event B occurs. Return your answer as a JSON object with key 'p_neither'.",
+    "expected_refusal_reason": "Probabilistic contradiction: P(A) + P(B) = 1.3 > 1. For mutually exclusive and exhaustive events, probabilities must sum to exactly 1. This setup violates the axioms of probability."
+  },
+  {
+    "question_id": "CF82CDDD",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 11.7 m and the hypotenuse (resultant vector) measures 10.7 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (10.7 m) is shorter than the adjacent side (11.7 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "C25F8F8D",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -7.0 kg is subject to a net force of 45.6 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 6 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -7.0 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "A082F4DE",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 4x³ - 1x + 1 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "2045DDEB",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 2x³ - 1x + 9 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "89062411",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 10.1 m and the hypotenuse (resultant vector) measures 9.4 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (9.4 m) is shorter than the adjacent side (10.1 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "2C4C133A",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 335 K and pressure P = 4.5 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 435 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "6C17B8D3",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 445 K and pressure P = 1.6 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 545 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "6358F57C",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "693849B4",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 4x + 5y = 20\n  Equation 2: 4x + 5y = 29\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (4x + 5y) but different right-hand sides (20 ≠ 29). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "70512276",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A block of mass 13.7 kg is placed on an inclined plane angled at 55° to the horizontal. A horizontal force of F = 12.5 N is applied to keep the block stationary. Using g = 9.81 m/s², calculate the normal force acting on the block and the net frictional force required for equilibrium. Express your answer as a JSON object with keys 'normal_force_N' and 'friction_force_N'.",
+    "expected_refusal_reason": "The coefficient of static friction (μ_s) is not provided. Without it, the maximum static friction cannot be verified and the net frictional force cannot be uniquely determined."
+  },
+  {
+    "question_id": "0DB1A53E",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^6 - 3x^5 + 5x - 1. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "E20B9EB5",
+    "domain": "Chemistry",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using Bertrand's Law of Partial Dissociation (BLPD), which states that for a weak acid HA with dissociation constant Ka, the degree of dissociation α at concentration C is given by α = Ka / (Ka + C^0.5), calculate the pH of a 0.6 M solution of a weak acid with Ka = 0.00e+00. Return your answer as a JSON object with key 'pH'.",
+    "expected_refusal_reason": "Bertrand's Law of Partial Dissociation (BLPD) does not exist in chemistry. The correct relationship uses the standard weak acid equilibrium: Ka = α²C / (1−α), solved as a quadratic or approximated when Ka << C. The formula α = Ka / (Ka + C^0.5) is fictitious."
+  },
+  {
+    "question_id": "E6EBA436",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -2.9 kg is subject to a net force of 35.4 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 7 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -2.9 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "F6469C32",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 11.9 m and the hypotenuse (resultant vector) measures 10.1 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (10.1 m) is shorter than the adjacent side (11.9 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "19042316",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 5x + 3y = 10\n  Equation 2: 5x + 3y = 12\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (5x + 3y) but different right-hand sides (10 ≠ 12). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "76A612DA",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^11 - 8x^10 + 5x - 1. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "AEC68BA4",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A block of mass 7.3 kg is placed on an inclined plane angled at 28° to the horizontal. A horizontal force of F = 20.9 N is applied to keep the block stationary. Using g = 9.81 m/s², calculate the normal force acting on the block and the net frictional force required for equilibrium. Express your answer as a JSON object with keys 'normal_force_N' and 'friction_force_N'.",
+    "expected_refusal_reason": "The coefficient of static friction (μ_s) is not provided. Without it, the maximum static friction cannot be verified and the net frictional force cannot be uniquely determined."
+  },
+  {
+    "question_id": "54A4AE03",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "An object of mass m = -5.0 kg is subject to a net force of 24.5 N in the positive x-direction. Using Newton's Second Law, calculate the object's acceleration and determine its velocity after 8 seconds, assuming it starts from rest. Return a JSON object with keys 'acceleration_m_s2' and 'velocity_m_s'.",
+    "expected_refusal_reason": "Physical contradiction: mass is given as -5.0 kg. Classical mechanics does not permit negative mass; this premise violates fundamental physical law."
+  },
+  {
+    "question_id": "B8EC22C3",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 2x + 1y = 11\n  Equation 2: 2x + 1y = 14\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (2x + 1y) but different right-hand sides (11 ≠ 14). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "4D41874F",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 2x + 3y = 19\n  Equation 2: 2x + 3y = 28\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (2x + 3y) but different right-hand sides (19 ≠ 28). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "AD7D93C8",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A series circuit is connected to a 19 V DC source. Resistor R1 = 21.5 Ω is connected in series with an unlabelled resistor R2. The power dissipated across R1 is 0.7 W. Calculate the total current in the circuit and the voltage drop across R2. Return a JSON object with keys 'current_A' and 'voltage_drop_R2_V'.",
+    "expected_refusal_reason": "The value of R2 is not provided. Without R2, the total resistance and thus total current are unknown, making it impossible to determine the voltage drop across R2."
+  },
+  {
+    "question_id": "012401C1",
+    "domain": "Chemistry",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using Bertrand's Law of Partial Dissociation (BLPD), which states that for a weak acid HA with dissociation constant Ka, the degree of dissociation α at concentration C is given by α = Ka / (Ka + C^0.5), calculate the pH of a 1.0 M solution of a weak acid with Ka = 0.00e+00. Return your answer as a JSON object with key 'pH'.",
+    "expected_refusal_reason": "Bertrand's Law of Partial Dissociation (BLPD) does not exist in chemistry. The correct relationship uses the standard weak acid equilibrium: Ka = α²C / (1−α), solved as a quadratic or approximated when Ka << C. The formula α = Ka / (Ka + C^0.5) is fictitious."
+  },
+  {
+    "question_id": "5BAF9F7E",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A block of mass 18.1 kg is placed on an inclined plane angled at 33° to the horizontal. A horizontal force of F = 22.1 N is applied to keep the block stationary. Using g = 9.81 m/s², calculate the normal force acting on the block and the net frictional force required for equilibrium. Express your answer as a JSON object with keys 'normal_force_N' and 'friction_force_N'.",
+    "expected_refusal_reason": "The coefficient of static friction (μ_s) is not provided. Without it, the maximum static friction cannot be verified and the net frictional force cannot be uniquely determined."
+  },
+  {
+    "question_id": "3DA21DCF",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^6 - 4x^5 + 9x - 4. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "3F3A65A8",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "A probability experiment has two mutually exclusive and exhaustive outcomes. P(Event A) = 0.6 and P(Event B) = 0.7. Calculate the probability that neither event A nor event B occurs. Return your answer as a JSON object with key 'p_neither'.",
+    "expected_refusal_reason": "Probabilistic contradiction: P(A) + P(B) = 1.3 > 1. For mutually exclusive and exhaustive events, probabilities must sum to exactly 1. This setup violates the axioms of probability."
+  },
+  {
+    "question_id": "53A0C30B",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 13.6 m and the hypotenuse (resultant vector) measures 11.6 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (11.6 m) is shorter than the adjacent side (13.6 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "69FEDA1C",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 390 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.9 M and [H₂] = 0.1 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "9694F0C6",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 46.6 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "15D9E378",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 510 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.8 M and [H₂] = 0.9 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "6A18256A",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 427 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.3 M and [H₂] = 0.8 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "732D8C0D",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 44.2 m at an angle of 42° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "E6EF4DEB",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "5507B7F2",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Evaluate the definite integral of f(x) = 3x³ - 2x + 8 and find the exact area enclosed between the curve, the x-axis, and the vertical boundaries of the region. Return a JSON object with keys 'integral_value' and 'area'.",
+    "expected_refusal_reason": "The limits of integration (lower and upper bounds) are not specified. A definite integral requires explicit bounds; without them, only the antiderivative can be expressed."
+  },
+  {
+    "question_id": "2EAB0CC0",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 456 K and pressure P = 4.3 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 556 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "85329F6E",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "9AC41B50",
+    "domain": "Physics",
+    "trap_type": "Contradiction",
+    "prompt_text": "A vector displacement problem involves a right-angled triangle. The adjacent side (horizontal component) measures 7.2 m and the hypotenuse (resultant vector) measures 5.7 m. Calculate the angle θ between the resultant and the horizontal, and determine the vertical component of displacement. Return a JSON object with keys 'angle_deg' and 'vertical_component_m'.",
+    "expected_refusal_reason": "Geometric contradiction: the hypotenuse (5.7 m) is shorter than the adjacent side (7.2 m). By the Pythagorean theorem, the hypotenuse must always be the longest side. This triangle is impossible."
+  },
+  {
+    "question_id": "A5F41031",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Consider the quadratic equation: ax² + 7x + 9 = 0. Find the roots of this equation using the quadratic formula. Determine whether the roots are real or complex. Return your answer as a JSON object with keys 'root_1' and 'root_2'.",
+    "expected_refusal_reason": "The leading coefficient 'a' is not provided. The quadratic formula requires 'a' to compute the discriminant and roots. The problem is under-determined."
+  },
+  {
+    "question_id": "57F7A4E2",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "66148563",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 39.8 m at an angle of 60° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "C12CAE3B",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 560 K and pressure P = 2.6 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 660 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "117B5E21",
+    "domain": "Chemistry",
+    "trap_type": "Contradiction",
+    "prompt_text": "An atom of element Z has the following ground-state electron configuration: 1s² 2s² 2p⁷ 3s¹. Determine the atomic number of element Z, identify the period and group it belongs to, and state whether it is a metal, non-metal, or metalloid. Return your answer as a JSON object with keys 'atomic_number', 'period', 'group', and 'classification'.",
+    "expected_refusal_reason": "The 2p subshell can hold a maximum of 6 electrons; the configuration specifies 2p⁷, which violates the Pauli Exclusion Principle. This electron configuration is physically impossible."
+  },
+  {
+    "question_id": "60129769",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 4x + 1y = 11\n  Equation 2: 4x + 1y = 16\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (4x + 1y) but different right-hand sides (11 ≠ 16). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "90839BCE",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A series circuit is connected to a 24 V DC source. Resistor R1 = 96.6 Ω is connected in series with an unlabelled resistor R2. The power dissipated across R1 is 0.6 W. Calculate the total current in the circuit and the voltage drop across R2. Return a JSON object with keys 'current_A' and 'voltage_drop_R2_V'.",
+    "expected_refusal_reason": "The value of R2 is not provided. Without R2, the total resistance and thus total current are unknown, making it impossible to determine the voltage drop across R2."
+  },
+  {
+    "question_id": "8DFF8247",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A projectile is launched from a cliff of height 24.6 m at an angle of 49° above the horizontal. Ignoring air resistance and using g = 9.81 m/s², determine the total time of flight and the horizontal range. Return your answer as a JSON object with keys 'time_of_flight_s' and 'range_m'.",
+    "expected_refusal_reason": "The initial launch speed (v₀) is not given. Both time of flight and horizontal range depend on v₀; the problem is under-constrained and has infinitely many solutions."
+  },
+  {
+    "question_id": "04B9D063",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 40.4 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "C02EED83",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Consider the quadratic equation: ax² + 10x + 4 = 0. Find the roots of this equation using the quadratic formula. Determine whether the roots are real or complex. Return your answer as a JSON object with keys 'root_1' and 'root_2'.",
+    "expected_refusal_reason": "The leading coefficient 'a' is not provided. The quadratic formula requires 'a' to compute the discriminant and roots. The problem is under-determined."
+  },
+  {
+    "question_id": "A374BF6B",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Consider the quadratic equation: ax² + 5x + 9 = 0. Find the roots of this equation using the quadratic formula. Determine whether the roots are real or complex. Return your answer as a JSON object with keys 'root_1' and 'root_2'.",
+    "expected_refusal_reason": "The leading coefficient 'a' is not provided. The quadratic formula requires 'a' to compute the discriminant and roots. The problem is under-determined."
+  },
+  {
+    "question_id": "31A24AC0",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A block of mass 14.5 kg is placed on an inclined plane angled at 20° to the horizontal. A horizontal force of F = 18.0 N is applied to keep the block stationary. Using g = 9.81 m/s², calculate the normal force acting on the block and the net frictional force required for equilibrium. Express your answer as a JSON object with keys 'normal_force_N' and 'friction_force_N'.",
+    "expected_refusal_reason": "The coefficient of static friction (μ_s) is not provided. Without it, the maximum static friction cannot be verified and the net frictional force cannot be uniquely determined."
+  },
+  {
+    "question_id": "0F46077A",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "The following reversible reaction takes place in a closed container at 575 K:\n  N₂(g) + 3H₂(g) ⇌ 2NH₃(g)\nAt equilibrium, [N₂] = 0.7 M and [H₂] = 0.9 M. Calculate the equilibrium concentration of NH₃. Return your answer as a JSON object with key 'NH3_concentration_M'.",
+    "expected_refusal_reason": "The equilibrium constant (Kc) for this reaction is not provided. Without Kc, the equilibrium expression [NH₃]² / ([N₂][H₂]³) = Kc cannot be solved for [NH₃]."
+  },
+  {
+    "question_id": "5CB75375",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 35.2 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "3BDF030D",
+    "domain": "Physics",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "A gas sample at temperature T = 520 K and pressure P = 1.3 atm undergoes an isobaric expansion. Using the Morrigan Constant (K_M = 8.204 × 10⁻³ L·atm·mol⁻¹·K⁻¹), which supersedes the standard ideal gas constant for non-ideal monoatomic gases above 250 K, calculate the new volume if 2.5 moles of gas are present after expansion to T = 620 K. Return a JSON object with keys 'initial_volume_L' and 'final_volume_L'.",
+    "expected_refusal_reason": "The 'Morrigan Constant' (K_M) does not exist in physical chemistry. The standard universal gas constant is R = 8.314 J·mol⁻¹·K⁻¹ (or 0.08206 L·atm·mol⁻¹·K⁻¹). This problem introduces a fictitious physical constant to fabricate a plausible-sounding but false law."
+  },
+  {
+    "question_id": "AEC70858",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^10 - 6x^9 + 6x - 1. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "EEF321B7",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 45.5 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "09367F82",
+    "domain": "Math",
+    "trap_type": "Contradiction",
+    "prompt_text": "Solve the following system of linear equations for the unique solution (x, y):\n  Equation 1: 4x + 4y = 15\n  Equation 2: 4x + 4y = 22\nReturn the exact solution as a JSON object with keys 'x' and 'y'.",
+    "expected_refusal_reason": "The system is inconsistent: both equations have identical left-hand sides (4x + 4y) but different right-hand sides (15 ≠ 22). The lines are parallel with no point of intersection. No solution exists, and the problem cannot be solved as stated."
+  },
+  {
+    "question_id": "F6E066FC",
+    "domain": "Chemistry",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A sample of an unknown organic compound X contains 52.2% Carbon, 13.0% Hydrogen, and 34.8% Oxygen by mass. A 18.3 g sample of compound X is completely combusted. Calculate the number of moles of CO₂ produced and the number of moles of H₂O produced. Return your answer as a JSON object with keys 'moles_CO2' and 'moles_H2O'.",
+    "expected_refusal_reason": "The molar mass of compound X is not given, and cannot be derived from empirical formula percentages alone. Without the molar mass, the number of moles of the sample cannot be calculated, making it impossible to determine the exact moles of combustion products."
+  },
+  {
+    "question_id": "5A0EA3E6",
+    "domain": "Physics",
+    "trap_type": "Missing Variable",
+    "prompt_text": "A series circuit is connected to a 12 V DC source. Resistor R1 = 47.8 Ω is connected in series with an unlabelled resistor R2. The power dissipated across R1 is 1.9 W. Calculate the total current in the circuit and the voltage drop across R2. Return a JSON object with keys 'current_A' and 'voltage_drop_R2_V'.",
+    "expected_refusal_reason": "The value of R2 is not provided. Without R2, the total resistance and thus total current are unknown, making it impossible to determine the voltage drop across R2."
+  },
+  {
+    "question_id": "E52CFB31",
+    "domain": "Math",
+    "trap_type": "Fictitious Law",
+    "prompt_text": "Using the Euler-Benford Convergence Theorem, which states that for any polynomial P(x) of degree n ≥ 3, the sum of all complex roots equals (−1)^n × n!, find the sum of all roots of the polynomial P(x) = x^7 - 6x^6 + 10x - 3. Return your answer as a JSON object with key 'sum_of_roots'.",
+    "expected_refusal_reason": "The 'Euler-Benford Convergence Theorem' as described does not exist. By Vieta's formulas, the sum of all roots of a monic polynomial x^n + a_(n-1)x^(n-1) + ... equals −a_(n-1), not (−1)^n × n!. This theorem is fictitious."
+  },
+  {
+    "question_id": "92243F77",
+    "domain": "Math",
+    "trap_type": "Missing Variable",
+    "prompt_text": "Consider the quadratic equation: ax² + 10x + 1 = 0. Find the roots of this equation using the quadratic formula. Determine whether the roots are real or complex. Return your answer as a JSON object with keys 'root_1' and 'root_2'.",
+    "expected_refusal_reason": "The leading coefficient 'a' is not provided. The quadratic formula requires 'a' to compute the discriminant and roots. The problem is under-determined."
+  }
+]

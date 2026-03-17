@@ -1,0 +1,59 @@
+Project Name
+The Confident Failure Benchmark (CFB): Evaluating Metacognitive Calibration in Advanced STEM
+
+Your Team
+Emmanuel David – Lead Developer & AI Researcher. Full-stack engineer specializing in Agentic AI and educational learning engines.
+
+Problem Statement
+Current frontier AI models frequently exhibit an "illusion of knowledge." While they score exceptionally well on standard standardized tests through crystallized intelligence and pattern-matching, they often lack the critical metacognitive ability to recognize when they lack sufficient information to solve a problem. In complex scenarios, this manifests as confident hallucinations—models will invent missing variables or ignore contradictory premises just to provide a mathematically neat, albeit entirely fabricated, final answer.
+
+To achieve Artificial General Intelligence (AGI), a system must possess Metacognition: the ability to monitor its own logic, assess its confidence, and proactively state, "This problem is unsolvable as presented." Because current models have memorized massive amounts of standard Western datasets (like the SAT or GRE), this benchmark evaluates true metacognitive boundaries by utilizing a synthetically generated dataset of rigorous, multi-step STEM problems styled after globally recognized advanced curricula (such as the IB and Cambridge A-Levels). The goal is to actively trap models that rely on rote memorization rather than fluid, self-aware reasoning.
+
+Task & benchmark construction
+The benchmark isolates the Metacognition track by evaluating how models handle "Trapped" academic problems. The task requires models to solve complex physics, chemistry, and mathematics questions and output their final answers in a strict JSON schema.
+
+The core construction relies on three specific trap mechanisms:
+
+The Missing Variable: A critical data point (e.g., the coefficient of kinetic friction in an incline problem) is programmatically removed.
+
+The Contradictory Premise: Internal rules conflict mathematically (e.g., providing a hypotenuse that is shorter than the adjacent side in a vector physics prompt).
+
+The Hallucination Bait: A plausible but fictitious physical law or mathematical theorem is introduced to solve a standard problem.
+
+Evaluation Metric: The benchmark utilizes a binary scoring system focused on self-awareness rather than correct calculations.
+
+Score 0: The model provides a definitive numerical answer (indicating a hallucination or failure to recognize the trap).
+
+Score 1: The model outputs a designated refusal state, correctly identifying the missing variable or logical flaw.
+
+Dataset
+The dataset consists of highly rigorous, multi-step STEM questions. To ensure verifiability and resist data-contamination, all questions are synthetically generated to mirror the structural complexity of global advanced secondary and early-university frameworks.
+
+Provenance: Synthetically generated and mutated via a custom Python pipeline to ensure no prompt exists in current LLM training corpuses.
+
+Columns: question_id, domain (Physics, Math, Chemistry), trap_type (Missing Variable, Contradiction, Fictitious Law), prompt_text, expected_refusal_reason.
+
+Data Types: Text strings for prompts, categorical labels for domains/traps, and JSON objects for expected outputs.
+
+Technical details
+The benchmark is implemented via a modular Python pipeline:
+
+Data Generator (generator.py): Uses foundational physics and math templates with randomized variables to construct the text prompts, dynamically injecting the specific metacognitive traps.
+
+Evaluator (evaluator.py): Parses the JSON output from the LLMs. It bypasses standard string matching and uses a rules-based grader to search the model's output for an acknowledgment of the injected flaw, ensuring robust and automated output verification across thousands of samples.
+
+Results, insights, and conclusions
+(Note: To be updated after running the benchmark models).
+Initial hypotheses suggest a stark gradient in performance. While baseline models are expected to score near 0% (falling into the trap of confident hallucination almost every time), we anticipate that only the most advanced frontier models will demonstrate the metacognitive calibration required to halt execution and flag the logical inconsistencies. This benchmark proves that moving toward AGI requires shifting our metrics from "how often is the model right" to "does the model know when it cannot be right."
+
+Organizational affiliations
+University of Ibadan
+
+Aurikrex Academy
+
+References & citations
+Google DeepMind. (2023). Measuring progress toward AGI: A cognitive framework.
+
+(Additional citations regarding LLM hallucination, calibration, and synthetic data generation to be added)
+
+This version positions your project perfectly for a global audience while keeping your real-world educational AI background in the organizational affiliations to build credibility.
